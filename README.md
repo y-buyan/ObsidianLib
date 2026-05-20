@@ -1,0 +1,1 @@
+在ubuntu环境下的obsidian主题和设置库
